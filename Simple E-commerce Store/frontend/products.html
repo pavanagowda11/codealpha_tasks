@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Products</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>My Store</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
+
+<section class="product-container">
+
+    <!-- Laptop -->
+    <div class="product-card">
+        <button class="wishlist-btn" data-id="1" onclick="toggleWishlist(1)">❤️</button>
+
+        <img src="images/laptop.jpg">
+
+        <h3>Laptop</h3>
+
+        <p>₹50,000</p>
+
+        <button onclick="viewDetails(1,'Laptop',50000,'images/laptop.jpg','Intel i7, 16GB RAM, SSD')">
+            View Details
+        </button>
+    </div>
+
+    <!-- Phone -->
+    <div class="product-card">
+        <button class="wishlist-btn" data-id="2" onclick="toggleWishlist(2)">❤️</button>
+
+        <img src="images/phone.jpg">
+
+        <h3>Smart Phone</h3>
+
+        <p>₹70,000</p>
+
+        <button onclick="viewDetails(2,'Smart Phone',70000,'images/phone.jpg','6.5 inch display, 8GB RAM')">
+            View Details
+        </button>
+    </div>
+
+    <!-- Headphones -->
+    <div class="product-card">
+        <button class="wishlist-btn" data-id="3" onclick="toggleWishlist(3)">❤️</button>
+
+        <img src="images/headphone.jpg">
+
+        <h3>Headphones</h3>
+
+        <p>₹2,000</p>
+
+        <button onclick="viewDetails(3,'Headphones',2000,'images/headphone.jpg','Noise cancelling')">
+            View Details
+        </button>
+    </div>
+
+    <!-- Watch -->
+    <div class="product-card">
+        <button class="wishlist-btn" data-id="4" onclick="toggleWishlist(4)">❤️</button>
+
+        <img src="images/watch.jpg">
+
+        <h3>Watch</h3>
+
+        <p>₹3,000</p>
+
+        <button onclick="viewDetails(4,'Watch',3000,'images/watch.jpg','Smart fitness watch')">
+            View Details
+        </button>
+    </div>
+
+    <!-- Keyboard -->
+    <div class="product-card">
+        <button class="wishlist-btn" data-id="5" onclick="toggleWishlist(5)">❤️</button>
+
+        <img src="images/keybord.jpg">
+
+        <h3>Mechanical Keyboard</h3>
+
+        <p>₹2,500</p>
+
+        <button onclick="viewDetails(5,'Keyboard',2500,'images/keybord.jpg','Mechanical RGB gaming keyboard')">
+            View Details
+        </button>
+    </div>
+
+    <!-- Earbuds -->
+    <div class="product-card">
+        <button class="wishlist-btn" data-id="7" onclick="toggleWishlist(7)">❤️</button>
+
+        <img src="images/Earbuds.jpg">
+
+        <h3>Wireless Earbuds</h3>
+
+        <p>₹1,000</p>
+
+        <button onclick="viewDetails(7,'Wireless Earbuds',1000,'images/Earbuds.jpg','Bluetooth 5.3 earbuds with deep bass')">
+            View Details
+        </button>
+    </div>
+
+</section>
+
+<!-- Link JavaScript -->
+<script src="js/products.js"></script>
+
+</body>
+</html>
